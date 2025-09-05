@@ -17,6 +17,9 @@ return (
         <li>
             <Link href="/listado-registro">Listado de Reservas</Link>
         </li>
+        <li>
+            <Link href="/dashboard">Dashboard</Link>
+        </li>
     </ul>
     </div>
 );
